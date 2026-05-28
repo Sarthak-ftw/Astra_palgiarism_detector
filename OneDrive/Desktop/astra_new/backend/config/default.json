@@ -1,0 +1,12 @@
+{
+  "k": 5,
+  "w": 4,
+  "astK": 8,
+  "astW": 6,
+  "weights": {
+    "token": 0.4,
+    "ast": 0.6
+  },
+  "cacheTTL": 3600000,
+  "timeoutMs": 5000
+}
